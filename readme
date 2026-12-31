@@ -1,0 +1,90 @@
+# Character-Level RNN Text Generation
+
+## Project Overview
+This project implements a Character-Level Recurrent Neural Network (RNN) to generate new text by learning patterns from a handwritten text dataset.
+
+The model learns character sequences from the training data and generates new text based on the patterns it has learned.
+
+## Objective
+- Understand Recurrent Neural Networks (RNNs).
+- Train a deep learning model on text data.
+- Learn character-level sequence prediction.
+- Generate new text using a trained model.
+
+## Technologies Used
+- Python
+- TensorFlow / Keras
+- NumPy
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+
+## Dataset
+The project uses an English text dataset in CSV format.
+
+The dataset contains text samples used to train the model to learn character patterns and sequences.
+
+## Project Workflow
+1. Load the dataset.
+2. Read and preprocess the text data.
+3. Extract unique characters.
+4. Convert characters into numerical representations.
+5. Create input sequences and target characters.
+6. Build a Character-Level RNN model.
+7. Train the model on the dataset.
+8. Generate new text using the trained model.
+
+## Model Architecture
+The model uses:
+- Embedding Layer
+- Recurrent Neural Network (LSTM)
+- Dense Layer
+- Softmax Activation
+
+The model predicts the next character based on previously learned character sequences.
+
+## Text Generation
+After training, the model generates new text character by character.
+
+The generated output is based on the learned patterns in the training dataset.
+
+## Installation
+
+Install the required libraries:
+
+```bash
+pip install tensorflow pandas numpy matplotlib
+```
+
+## How to Run
+
+1. Download or prepare the dataset.
+2. Place the CSV file in the project folder.
+3. Open the Jupyter Notebook.
+4. Run all cells in sequence.
+5. Train the model.
+6. Generate new text using the trained model.
+
+## Expected Output
+The trained RNN generates text sequences that reflect patterns learned from the training dataset.
+
+The quality of generated text depends on the dataset size, preprocessing, model architecture, and training duration.
+
+## Learning Outcomes
+- Understanding character-level text processing.
+- Learning sequence modeling using RNNs.
+- Applying LSTM for text generation.
+- Understanding deep learning model training.
+- Generating text using a trained neural network.
+
+## Conclusion
+This project demonstrates the application of Recurrent Neural Networks for character-level text generation. It provides practical experience in text preprocessing, sequence modeling, deep learning, and creative text generation.
+
+## Author
+Nivedita Kathane
+
+## Internship
+CODSOFT Machine Learning Internship
+
+## Task
+Task 5 – Character-Level RNN Text Generation
